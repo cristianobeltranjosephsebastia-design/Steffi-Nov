@@ -1,0 +1,19 @@
+<div class="container">
+    <h1>Temperatura</h1>
+    <div class="row">
+        <div class="col">
+            <input type="number" placeholder="Ingrese la temperatura" #inputTemp>
+            <button (click)="Tempt = inputTemp.valueAsNumber; Categorizar()">Enviar</button>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <div [ngSwitch]="Rango">
+                <span *ngSwitchCase="'Caliente'">Esta Caliente afuera</span>
+                <span *ngSwitchCase="'Templado'">Esta Templado afuera</span>
+                <span *ngSwitchCase="'Frio'">Esta Frio afuera</span>
+                <span *ngSwitchDefault>Temperatura no valida</span>
+            </div>
+        </div>
+    </div>
+</div>

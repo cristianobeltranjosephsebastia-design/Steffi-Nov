@@ -1,0 +1,59 @@
+<div class="container">
+    <h1>Dias</h1>
+    <div class="row">
+        <div class="col">
+            <input type="text" placeholder="Escriba un dia de la semana" #inputDia>
+            <button (click)="dia=inputDia.value">Enviar</button>
+        </div>
+        <div class="col">
+            <div [ngSwitch]="dia">
+                <div *ngSwitchCase="'Lunes'">Lunes
+                    <div class="col">
+                        <ul>
+                            <li>Malaver 7-12 am</li>
+                            <li>Steffi 1-5 pm</li>
+                        </ul>
+                    </div>
+                </div>
+                <div *ngSwitchCase="'Martes'">Martes
+                    <div class="col">
+                        <ul>
+                            <li>No hay clase</li>
+                        </ul>
+                    </div>
+                </div>
+                <div *ngSwitchCase="'Miercoles'">Miercoles
+                    <ul>
+                        <li>Steffi 7-1 am</li>
+                    </ul>
+                </div>
+                <div *ngSwitchCase="'Jueves'">Jueves
+                    <ul>
+                        <li>Zilia 10-12 am</li>
+                        <li>Esteban 1-5 pm</li>
+                    </ul>
+                </div>
+                <div *ngSwitchCase="'Viernes'">Viernes
+                    <ul>
+                        <li>Malaver 1-5 pm</li>
+                    </ul>
+                </div>
+                <div *ngSwitchCase="'Sabado'">Sabado
+                    <div class="col">
+                        <ul>
+                            <li>No hay clase</li>
+                        </ul>
+                    </div>    
+                </div>
+                <div *ngSwitchCase="'Domingo'">Domingo
+                <div class="col">
+                        <ul>
+                            <li>No hay clase</li>
+                        </ul>
+                    </div>    
+                </div>
+                <div *ngSwitchDefault>Dia no valido</div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,21 @@
+<div class="container">
+    <h1>Suscripciones</h1>
+    <div class="row">
+        <div class="col">
+            <label for="Suscripcion" placeholder="Elija su plan"></label>
+            <select id="Suscripcion" [(ngModel)]="Suscripciones">
+                <option value="Basico">Plan Basico</option>
+                <option value="Estandar">Plan Estandar</option>
+                <option value="Premium">Plan Premium</option>
+            </select>
+        </div>
+    </div>
+    <div class="row">
+        <div [ngSwitch]="Suscripciones">
+            <span *ngSwitchCase="'Basico'"><h2>Plan Basico:</h2> limitado al contenido con anuncios publicitarios...</span>
+            <span *ngSwitchCase="'Estandar'"><h2>Plan Estandar:</h2> Acceso completo al contendio sin anuncios publicitarios...</span>
+            <span *ngSwitchCase="'Premium'"><h2>Plan Premium: </h2>Acceso completo al contenido sin anuncios publicitarios y muchos beneficios...</span>
+            <span *ngSwitchDefault>Por favor seleccionar su plan</span>
+        </div>
+    </div>
+</div>

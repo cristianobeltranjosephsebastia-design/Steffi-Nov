@@ -1,0 +1,19 @@
+<div class="container">
+    <div class="row">
+        <label for="Status">Order Status:</label> <br>
+        <select class="form-select"  id="Status" [(ngModel)]="orderStatus">
+            <option value="Procesing">Order: Procesing</option>
+            <option value="Shipped">Order: Shipped</option>
+            <option value="Delivered">Order: Delivered</option>
+            <option value="Cancelled">Order: Cancelled</option>
+        </select>
+    </div>
+    <div class="row">
+        <div [ngSwitch]="orderStatus">
+            <div *ngSwitchCase="'Procesing'">Your order is begin procesing</div>
+            <div *ngSwitchCase="'Shipped'">Your order has been shipped</div>
+            <div *ngSwitchCase="'Delivered'">Your order has been delivered</div>
+            <div *ngSwitchCase="'Cancelled'">Your order was cancelled</div>
+        </div>
+    </div>
+</div>  
